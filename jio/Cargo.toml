@@ -16,7 +16,7 @@ eyre = "0.6"
 
 [dependencies.reqwest]
 version = "0.13"
-features = ["openssl"]
+features = ["rustls"]
 
 [dependencies.uuid]
 version = "1"

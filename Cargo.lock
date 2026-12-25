@@ -1487,6 +1487,7 @@ dependencies = [
  "eyre",
  "futures",
  "ori-native",
+ "reqwest",
  "serde",
  "theme",
  "uuid",
