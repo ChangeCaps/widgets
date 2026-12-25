@@ -17,6 +17,12 @@ pkgs.rustPlatform.buildRustPackage rec {
   nativeBuildInputs = [
     pkgs.pkg-config
     pkgs.rust-analyzer
+    pkgs.gtk4
+    pkgs.gtk4-layer-shell
+    pkgs.librsvg
+    pkgs.pulseaudio
+    pkgs.dbus
+    pkgs.aws-lc
   ];
 
   buildInputs = [
