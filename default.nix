@@ -8,8 +8,9 @@ pkgs.rustPlatform.buildRustPackage {
   cargoLock = {
     lockFile = ./Cargo.lock;
     outputHashes = {
-      "ori-0.1.0" = "sha256-rPZReDC6jwfn6ariuezpzEv/AqWJRKh3b0pWod1wmgw=";
-      "ori-native-0.1.0" = "sha256-wyJvImXRBj/bsQrS8aVRNbxD2e+UYhNIotrLE1r8h3s=";
+      "ori-0.1.0" = "sha256-ezjG5SsFUA7MY6S3Una/NZPadVCsvX9hOIlF3XPmqdo=";
+      "ori-native-0.1.0" = "sha256-+VlQcG9CNtQRxaEj8X4KWruZglOWOCsvdeTZXFqB/QQ=";
+      "bespoke-0.1.0" = "sha256-XT7fZdagePMOZDhbs+TYsouISl962T/i0kgAABzgLio=";
     };
   };
 

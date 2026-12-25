@@ -8,6 +8,7 @@ crate-type = ["lib", "dylib"]
 
 [dependencies]
 ori-native = { workspace = true }
+bespoke = { workspace = true }
 theme = { workspace = true }
 
 futures = "0.3"
@@ -20,9 +21,6 @@ features = ["v4", "serde"]
 [dependencies.serde]
 version = "1"
 features = ["derive"]
-
-[dependencies.bespoke]
-git = "https://github.com/changecaps/bespoke"
 
 [package.metadata.android]
 package = "org.jio.jio"

@@ -15,3 +15,6 @@ theme = { path = "theme" }
 [workspace.dependencies.ori-native]
 git = "https://github.com/ori-ui/ori-native"
 features = ["layer-shell"]
+
+[workspace.dependencies.bespoke]
+git = "https://github.com/changecaps/bespoke"
