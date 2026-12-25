@@ -24,6 +24,7 @@ pkgs.rustPlatform.buildRustPackage {
     pkgs.gtk4-layer-shell
     pkgs.librsvg
     pkgs.pulseaudio
+    pkgs.openssl
     pkgs.dbus
   ];
 }
