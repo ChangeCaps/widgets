@@ -25,6 +25,7 @@ pkgs.rustPlatform.buildRustPackage rec {
     pkgs.librsvg
     pkgs.pulseaudio
     pkgs.dbus
+    pkgs.aws-lc
   ];
 
   LD_LIBRARY_PATH = pkgs.lib.makeLibraryPath buildInputs;
