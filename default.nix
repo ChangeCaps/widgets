@@ -1,6 +1,6 @@
 { pkgs ? import <nixpkgs> {} }:
 
-pkgs.rustPlatform.buildRustPackage {
+pkgs.rustPlatform.buildRustPackage rec {
   pname = "widgets";
   version = "0.1.0";
   src = pkgs.lib.cleanSource ./.;
@@ -24,7 +24,8 @@ pkgs.rustPlatform.buildRustPackage {
     pkgs.gtk4-layer-shell
     pkgs.librsvg
     pkgs.pulseaudio
-    pkgs.openssl
     pkgs.dbus
   ];
+
+  LD_LIBRARY_PATH = pkgs.lib.makeLibraryPath buildInputs;
 }
